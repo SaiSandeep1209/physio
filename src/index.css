@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bg font-body text-[17px] leading-[1.7] text-ink antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-bg;
+  }
+}
+
+@layer utilities {
+  .container-x {
+    @apply mx-auto max-w-content px-6 sm:px-8;
+  }
+  .eyebrow {
+    @apply font-body text-[13px] uppercase tracking-[0.15em] text-muted;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-primary px-7 py-3.5 font-body text-[15px] font-medium text-surface transition-colors duration-300 ease-physio hover:bg-[#18604A];
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border border-ink/15 px-7 py-3.5 font-body text-[15px] font-medium text-ink transition-colors duration-300 ease-physio hover:border-ink/30;
+  }
+  .field {
+    @apply w-full rounded-xl border border-ink/15 bg-surface px-4 py-3 text-[15px] text-ink transition-colors duration-300 ease-physio focus:border-primary;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

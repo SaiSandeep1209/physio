@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the Sitemap directive once the real domain is live:
+# Sitemap: https://REAL-DOMAIN/sitemap.xml
